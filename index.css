@@ -1,4 +1,60 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
 html, body {
     margin: 0;
     padding: 0;
+    height: 100%;
 }
+
+.grid-container {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    min-height: 100vh;
+}
+
+/* form section */
+form input,
+form select {
+    height: 3em;
+}
+
+.color-scheme-form {
+    display: grid;
+    grid-template-columns: 1fr 6fr 3fr;
+    padding: 1em;
+
+}
+
+.get-color-btn {
+    margin: 0 0 0 2em;
+}
+
+/* colors section */
+.colors-container,
+.hex-id-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    height: auto;
+}
+
+.colors-container {
+    min-height: 0;
+}
+
+.color {
+    height: 100%;
+}
+
+/* .hex id section */
+.hex-id {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em;
+}
+
